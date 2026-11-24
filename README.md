@@ -1,8 +1,6 @@
 <h1 align="center">Cześć 👋, jestem Delejted</h1>
 <h3 align="center">Jestem developerem no i chyba tyle witam w mojej kuchni </h3>
 
-- Aktualnie gotuje...
-
 <h3 align="left">Możesz mnie zobaczyć lub skontaktować się ze mną na:</h3>
 <p align="left">
 <a href="https://youtube.com/@d3leted_d3v" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/youtube.svg" alt="https://www.youtube.com/@D3LETED_D3V" height="30" width="40" /></a>
